@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MESS</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230b0b0b'/><rect x='2' y='4' width='3' height='8' fill='%23d4ff00'/><rect x='7' y='2' width='2' height='12' fill='%23eaeaea'/><rect x='11' y='6' width='3' height='5' fill='%23ff3d00'/></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="./assets/index-iQNVWzBE.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CQ_AOhQ5.css">
+  </head>
+  <body>
+    <header class="top">
+      <h1 class="logo" data-text="MESS">MESS</h1>
+      <p class="tagline">happy accident machine</p>
+      <nav class="transport" aria-label="Transport">
+        <button id="play" class="btn btn-play" type="button" title="Play / stop (space)">▶ PLAY</button>
+        <button id="roll" class="btn" type="button" title="New seed (R)">ROLL</button>
+        <button id="mutate" class="btn" type="button" title="Re-roll a quarter of the loop (M)">MUTATE</button>
+        <button id="dice" class="btn" type="button" title="Randomise the knobs themselves (D)">DICE</button>
+        <button id="export" class="btn btn-hot" type="button" title="Download as WAV (E)">EXPORT</button>
+        <label class="seed">
+          <span>seed</span>
+          <input id="seed" type="text" spellcheck="false" autocomplete="off" maxlength="8" />
+        </label>
+      </nav>
+    </header>
+
+    <main>
+      <section class="block" aria-labelledby="sources-title">
+        <div class="block-head">
+          <h2 id="sources-title">SOURCES</h2>
+          <div class="block-actions">
+            <button id="load" class="btn btn-small" type="button">+ LOAD</button>
+            <button id="demo" class="btn btn-small" type="button">DEMO</button>
+            <input id="file" type="file" accept="audio/*" multiple hidden />
+          </div>
+        </div>
+        <div id="sources" class="sources"></div>
+        <div id="empty" class="empty">
+          <p class="empty-big">DROP AUDIO HERE</p>
+          <p>wav · mp3 · aiff · flac · ogg — a drum loop is a good start</p>
+        </div>
+      </section>
+
+      <section class="block" aria-labelledby="output-title">
+        <div class="block-head">
+          <h2 id="output-title">OUTPUT</h2>
+          <span id="output-info" class="dim"></span>
+        </div>
+        <canvas id="output" class="output-canvas"></canvas>
+      </section>
+
+      <div id="controls" class="controls"></div>
+
+      <section class="block" aria-labelledby="history-title">
+        <div class="block-head">
+          <h2 id="history-title">HISTORY</h2>
+          <span class="dim">click to go back · Z steps back</span>
+        </div>
+        <ol id="history" class="history"></ol>
+      </section>
+    </main>
+
+    <footer id="status" class="status" role="status">Drop a loop, press space.</footer>
+    <div id="dropzone" class="dropzone" aria-hidden="true">DROP IT</div>
+  </body>
+</html>
