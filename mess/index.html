@@ -8,8 +8,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/index-CZn-5b9P.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DPupOxG1.css">
+    <script type="module" crossorigin src="./assets/index-oh8Kw2H6.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DMjXBdQr.css">
   </head>
   <body>
     <header class="top">
@@ -46,21 +46,20 @@
       </section>
 
       <section class="block" aria-labelledby="output-title">
-        <div class="block-head">
+        <div class="block-head output-head">
           <h2 id="output-title">OUTPUT</h2>
           <span id="output-info" class="dim"></span>
+          <div id="output-strip" class="strip" role="group" aria-label="Output settings"></div>
         </div>
         <canvas id="output" class="output-canvas"></canvas>
       </section>
 
       <div id="controls" class="controls"></div>
 
-      <section class="block" aria-labelledby="history-title">
-        <div class="block-head">
-          <h2 id="history-title">HISTORY</h2>
-          <span class="dim">click to go back · Z steps back</span>
-        </div>
+      <section class="block history-row" aria-labelledby="history-title">
+        <h2 id="history-title">HISTORY</h2>
         <ol id="history" class="history"></ol>
+        <span class="dim history-hint">click to go back · Z steps back</span>
       </section>
     </main>
 
